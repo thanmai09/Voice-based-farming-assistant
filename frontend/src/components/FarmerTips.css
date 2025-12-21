@@ -1,0 +1,94 @@
+.farmer-tips {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.farmer-tips h2 {
+  color: #2d5016;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 1.8em;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 0.95em;
+}
+
+.tips-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.tip-card {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-left: 4px solid #4a7c2a;
+  padding: 1.5rem;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(45, 80, 22, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(45, 80, 22, 0.2);
+}
+
+.tip-number {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  width: 30px;
+  height: 30px;
+  background: #4a7c2a;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+
+.tip-text {
+  margin: 0;
+  color: #333;
+  line-height: 1.6;
+  padding-top: 0.5rem;
+  font-size: 0.95em;
+}
+
+.tips-footer {
+  background: #fff9e6;
+  border: 2px dashed #ffc107;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.tips-footer p {
+  margin: 0;
+  color: #333;
+  font-size: 0.95em;
+}
+
+@media (max-width: 768px) {
+  .farmer-tips {
+    padding: 1.5rem;
+  }
+
+  .farmer-tips h2 {
+    font-size: 1.4em;
+  }
+
+  .tips-container {
+    grid-template-columns: 1fr;
+  }
+}
